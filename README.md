@@ -1,6 +1,6 @@
 # Stupefy! ⚡
 
-> A Chrome extension (Manifest V3) that detects Spotify Web Player ads and handles them via a **skip → speed-up → mute** fallback chain. Built as a learning project with 25+ intentional, educational commits.
+> A Chrome extension (Manifest V3) that detects Spotify Web Player ads and handles them via a **skip → speed-up → mute** fallback chain. Built as a learning project with educational commits.
 
 > 📖 **New here? Start with [LEARNING.md](./LEARNING.md)** — it explains every concept, the correct order to read the source files, and how to rebuild this from scratch.
 
